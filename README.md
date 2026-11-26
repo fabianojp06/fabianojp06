@@ -21,5 +21,5 @@ Também já trabalhei com Java (Spring Boot, microsserviços), Python e Terrafor
 
 ## Contato
 
-- LinkedIn: [fabianogarcia-devjs](https://www.linkedin.com/in/fabianogarcia-devjs/)
+- LinkedIn: [fabianogarcia-devjs](https://www.linkedin.com/in/fabiano-garciascr/)
 - Aberto a oportunidades
